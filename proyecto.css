@@ -1,0 +1,406 @@
+@font-face {
+    font-family: "titu";
+    src: url(./fonts/Ducados.otf);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f5f7f4;
+    color: #333;
+}
+
+/* CABECERA */
+header {
+    background: linear-gradient(120deg, #123d2c, #236747);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.logo {
+    width: 150px;
+}
+
+.cab {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    justify-content: center;
+}
+
+.titulo {
+    font-size: 80px;
+    letter-spacing: 2px;
+    margin: 10px 0 25px;
+    font-family: "titu";
+    text-shadow: 2px 3px 5px rgba(0,0,0,.35);
+}
+
+/* MENU */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #d8b45a;
+    color: #123d2c;
+    transform: translateY(-3px);
+}
+
+/* SECCIONES */
+section {
+    background-color: white;
+    width: 88%;
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #123d2c;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contenido {
+    padding: 15px;
+    text-align: center;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #555;
+}
+
+strong {
+    color: #123d2c;
+}
+
+/* FONDO DE NAVIDAD */
+#navi {
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("./fotos/images.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#navi h2,
+#navi p,
+#navi strong {
+    color: white;
+    text-shadow: 1px 1px 3px black;
+}
+
+/* DESTINOS */
+#dest {
+    cursor: url(./cursor/avion.png), auto;
+}
+
+#dest .contenido > ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+#dest .contenido > ul > li {
+    background-color: #f5f7f4;
+    padding: 15px;
+    border-radius: 8px;
+    color: #123d2c;
+    font-weight: bold;
+}
+
+#dest ul ul {
+    list-style: none;
+    padding-left: 15px;
+}
+
+#dest ul ul li {
+    color: #666;
+    font-weight: normal;
+    font-size: 15px;
+    padding: 4px;
+}
+
+#dest .contenido > ul > li:hover {
+    background-color: #d6f1d2;
+}
+
+/* GALERIA CON CSS GRID */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.galeria-grid img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform .4s ease, box-shadow .4s ease;
+    cursor: url(./cursor/cursor.cur), auto;
+}
+
+.galeria-grid img:hover {
+    transform: scale(1.06);
+    box-shadow: 0 8px 20px rgba(0,0,0,.45);
+}
+
+/* HOW TO: TOGGLE HIDE AND SHOW */
+#howto button {
+    background-color: #123d2c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#howto button:hover {
+    background-color: #d8b45a;
+    color: #123d2c;
+}
+
+#informacion {
+    display: none;
+    background-color: #e5f2e8;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+/* TABLA DE TARIFAS */
+#tar table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    border: none;
+}
+
+#tar th {
+    background-color: #123d2c;
+    color: white;
+    padding: 18px;
+}
+
+#tar td {
+    padding: 16px;
+    background-color: #f8faf7;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+#tar tr:hover td {
+    background-color: #edf3ed;
+}
+
+/* FORMULARIO */
+#con form {
+    max-width: 650px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#con label {
+    width: 70%;
+    text-align: left;
+    margin: 0;
+    font-weight: bold;
+    color: #123d2c;
+}
+
+#con input,
+#con textarea {
+    width: 70%;
+    padding: 14px;
+    margin: 0 0 10px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial;
+}
+
+#con textarea {
+    height: 120px;
+}
+
+#con input[type="submit"],
+#con input[type="reset"] {
+    width: 120px;
+    cursor: pointer;
+}
+
+#con input[type="submit"] {
+    background-color: #123d2c;
+    color: white;
+}
+
+#con input[type="reset"] {
+    background-color: #d8b45a;
+    color: #222;
+}
+/* MAPA */
+iframe {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* ENLACES VOLVER */
+section > a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #123d2c;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 18px;
+    border: 1px solid #123d2c;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+section > a:hover {
+    background-color: #123d2c;
+    color: white;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background: linear-gradient(120deg, #123d2c, #236747);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    margin-top: 40px;
+    gap: 25px;
+}
+
+footer img {
+    width: 180px;
+}
+
+footer h2 {
+    color: white;
+    font-size: 50px;
+    letter-spacing: 2px;
+    margin: 10px 0 25px;
+    font-family: "titu";
+}
+
+footer strong {
+    color: white;
+}
+
+/* ADAPTACION A MOVILES */
+@media (max-width: 768px) {
+    section {
+        width: 94%;
+        padding: 20px;
+        margin: 25px auto;
+    }
+
+    .titulo {
+        font-size: 30px;
+    }
+
+    .cab {
+        gap: 15px;
+    }
+
+    .logo {
+        width: 90px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+
+    #dest .contenido > ul {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .galeria-grid img {
+        height: 130px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    td,
+    th {
+        padding: 7px;
+    }
+
+    input,
+    textarea {
+        width: 90%;
+    }
+
+    label {
+        margin-left: 5%;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 420px) {
+    .galeria-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .titulo {
+        font-size: 25px;
+    }
+}
