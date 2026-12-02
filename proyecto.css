@@ -228,53 +228,64 @@ strong {
 }
 
 /* FORMULARIO */
-#con form {
-    max-width: 650px;
-    margin: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
+#con {
+    text-align: center;
 }
 
-#con label {
-    width: 70%;
+form {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+    padding: 25px;
+}
+
+label {
+    display: block;
     text-align: left;
-    margin: 0;
+    margin-left: 15%;
     font-weight: bold;
     color: #123d2c;
 }
 
-#con input,
-#con textarea {
+input,
+textarea {
     width: 70%;
     padding: 14px;
-    margin: 0 0 10px;
+    margin: 8px;
     border: 1px solid #ddd;
     border-radius: 7px;
     font-size: 15px;
     font-family: Arial;
+    background-color: #fafafa;
 }
 
-#con textarea {
+textarea {
     height: 120px;
+    resize: vertical;
 }
 
-#con input[type="submit"],
-#con input[type="reset"] {
-    width: 120px;
+input[type="submit"] {
+    background-color: #123d2c;
+    color: white;
+    width: 100px;
     cursor: pointer;
 }
 
-#con input[type="submit"] {
-    background-color: #123d2c;
-    color: white;
+input[type="submit"]:hover {
+    background-color: #236747;
 }
 
-#con input[type="reset"] {
+input[type="reset"] {
     background-color: #d8b45a;
     color: #222;
+    width: 100px;
+    cursor: pointer;
 }
+
+input[type="reset"]:hover {
+    background-color: #c49a36;
+}
+
 /* MAPA */
 iframe {
     display: block;
